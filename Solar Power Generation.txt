@@ -1,0 +1,13 @@
+{
+  "name": "Solar Slate",
+  "dataColors": ["#F5A623", "#1B2A41", "#1D9E75", "#5B7083", "#D64545", "#8FB8DE", "#C9D3DD", "#B97A0E"],
+  "background": "#FFFFFF",
+  "foreground": "#1B2A41",
+  "tableAccent": "#F5A623",
+  "good": "#1D9E75",
+  "neutral": "#F5A623",
+  "bad": "#D64545",
+  "maximum": "#1D9E75",
+  "center": "#F5A623",
+  "minimum": "#D64545"
+}
