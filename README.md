@@ -101,5 +101,10 @@ python solar_kpis.py      # set PLANT = 1 or 2 inside the file
 python rca_daily.py
 python run_sql.py         # run one query: python run_sql.py 5
 ```
+### Excel report macro
+`SolarKPI_Macro.bas` (Excel VBA) imports the daily KPI CSV, builds a per-inverter
+summary with SUMIFS/AVERAGEIFS formulas, highlights outage days and underperforming
+inverters with conditional formatting, and exports a one-page PDF report.
+Import the module (Alt+F11 > File > Import File), save as .xlsm, then run RunAll (Alt+F8).
 
 Open the `.pbix` file in Power BI Desktop to see the 2-page dashboard (Solar Overview, Inverter Analysis).
