@@ -8,6 +8,7 @@ Performance analysis of two solar plants (44 inverters): which inverters underpe
 
 ![Solar Overview](screenshots/dashboard_page1.png)
 ![Inverter Analysis](screenshots/dashboard_page2.png)
+![Excel VBA Report](screenshots/excel_report.png)
 
 ## Business problem
 
