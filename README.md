@@ -2,7 +2,7 @@
 
 Performance analysis of two solar plants (44 inverters): which inverters underperform, why, and what the losses cost.
 
-**Tools:** Python (pandas, NumPy), SQL (SQLite), Power BI (DAX)
+**Tools:** Python (pandas, NumPy), SQL (SQLite), Power BI (DAX), Excel (VBA)
 
 ## Dashboard
 
@@ -91,7 +91,7 @@ run_sql.py            runs solar_queries.sql on the KPI tables
 solar_queries.sql     the 9 SQL queries
 solar_performance_analysis.ipynb   notebook walk-through
 screenshots/          dashboard pages
-Solar_Power_Generation_Dashboard.pbix
+Solar Power Generation Dash Board.pbix
 ```
 
 ## How to run
